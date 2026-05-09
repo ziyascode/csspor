@@ -1,0 +1,77 @@
+body{
+  background-color: #463232;
+  color: hsl(0, 0%, 100%);
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin: 0 auto;
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+  border: 1px solid blue;
+  padding: 30px;
+  max-height: 100px;
+  max-width: 600px;
+  border-radius: 2px;
+  display: flex;
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings;
+}
+
+.bcrq{
+  border: 2px solid red;
+  border-radius: 8px;
+  background-color: #521a1a;
+  text-align: left;
+}
+
+#bcrqyazisi{
+  text-align: center;
+}
+.brcqici{
+  text-align: left;
+}
+
+.duyme{
+  font-size: large;
+  font-style: italic;
+  font-weight: bold
+}
+
+img {
+  width: 200px;
+  height: auto;
+  box-shadow: 0px 2px 4px;
+  border-radius: 8px;
+}
+
+p{
+  color: rgb(146, 249, 3);
+}
+
+#buton {
+  cursor: pointer;
+  background-color: blue;
+  color: white;
+  border: 2px solid blueviolet;
+  border-radius: 100px;
+  padding: 8px 10px;
+  font-weight: 800;
+}
+
+h1{
+  font-size: 70px;
+  font-weight: 900;
+}
+
+button:hover{
+ transform: scale(1.05);  /* ai yazdi bunu */ 
+ 
+}
+
+button:active{
+  transform: scale(0.95); /*bunuda ai yazdi*/
+}
